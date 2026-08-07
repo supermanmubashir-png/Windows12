@@ -1,6 +1,6 @@
 const CACHE_NAME = 'win12-concept-v1';
 const ASSETS_TO_CACHE = [
-  './windows12-concept 9.html',
+  './index.html',
   './manifest.json'
 ];
 
