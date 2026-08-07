@@ -1,7 +1,7 @@
 {
   "name": "Windows 12 Concept",
   "short_name": "Win12 Concept",
-  "start_url": "./windows12-concept 9.html",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0a0c14",
   "theme_color": "#0a0c14",
